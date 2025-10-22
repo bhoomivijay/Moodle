@@ -1,0 +1,131 @@
+/* Reset and base setup */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #000;
+  color: #fff;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  display: flex;
+  height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 82px;
+  background-color: #2b2b2b;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+
+/* Menu icon (3 lines) */
+.menu-icon {
+  width: 20px;
+  height: 2px;
+  background-color: #ffb400;
+  position: relative;
+  top: 10px;
+}
+.menu-icon::before,
+.menu-icon::after {
+  content: "";
+  position: absolute;
+  width: 20px;
+  height: 2px;
+  background-color: #ffb400;
+  left: 0;
+}
+.menu-icon::before {
+  top: -6px;
+}
+.menu-icon::after {
+  top: 6px;
+}
+
+/* Home and settings icons (simple circles) */
+.home-icon,
+.settings-icon {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: #ffb400;
+}
+
+.middle {
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+}
+
+.bottom {
+  margin-bottom: 10px;
+}
+
+/* Main content */
+.main {
+  padding: 70px 100px;
+  position: relative;
+}
+
+h1 {
+  font-size: 2.6em;
+  font-weight: 700;
+  margin-bottom: 0.3em;
+}
+
+.support-text {
+  color: #ffb400;
+  font-size: 1em;
+  margin-bottom: 40px;
+  border-bottom: 1px solid #3d3d3d;
+  padding-bottom: 10px;
+  width: fit-content;
+}
+
+/* Info box */
+.info-box {
+  background-color: #3d3d3d;
+  padding: 30px;
+  width: 370px;
+  border-radius: 15px;
+  font-size: 0.95em;
+  line-height: 1.6em;
+  color: #f1f1f1;
+  margin-left: 350px;
+}
+
+.info-box a {
+  color: #b5cfff;
+  text-decoration: underline;
+}
+
+/* Moodle logo */
+.logo {
+  position: absolute;
+  top: 25px;
+  right: 35px;
+  color: #ffb400;
+  font-size: 30px;
+  font-weight: 700;
+  font-family: sans-serif;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 65px;
+  }
+  .main {
+    padding: 50px 40px;
+  }
+  .info-box {
+    width: 90%;
+    margin-left: 0;
+  }
+}

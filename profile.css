@@ -1,0 +1,211 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1f1f1f;
+  color: #fff;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+  background-color: #2b2b2b;
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-right: 2px solid #1a1a1a;
+  padding: 20px 0;
+}
+
+.nav {
+  list-style: none;
+}
+
+.nav li {
+  color: #d8d8d8;
+  font-size: 16px;
+  padding: 18px 25px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav li:hover {
+  background-color: #383838;
+}
+
+.logo-text {
+  color: #ffb400;
+  font-weight: 600;
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+.active {
+  background-color: #383838;
+  border-left: 3px solid #ffb400;
+  color: #fff;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #3d3d3d;
+  margin: 20px 0;
+}
+
+/* Main content */
+.main {
+  flex: 1;
+  background-color: #000;
+  padding: 50px 80px;
+  overflow-y: auto;
+  position: relative;
+}
+
+header {
+  position: relative;
+  margin-bottom: 40px;
+}
+
+header h1 {
+  font-size: 2.4em;
+  font-weight: 700;
+}
+
+.subtitle {
+  color: #ffb400;
+  font-size: 1.1em;
+  margin-top: 5px;
+  border-bottom: 1px solid #3d3d3d;
+  padding-bottom: 10px;
+  width: fit-content;
+}
+
+/* Top-right logo and logout */
+.top-right {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.moodle-logo {
+  font-size: 32px;
+  font-weight: 700;
+  color: #ffb400;
+}
+
+.logout-btn {
+  background-color: transparent;
+  color: #ffb400;
+  border: 1px solid #ffb400;
+  border-radius: 15px;
+  padding: 6px 15px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s ease;
+}
+
+.logout-btn:hover {
+  background-color: #ffb400;
+  color: #000;
+}
+
+/* Profile grid */
+.profile-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 25px;
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+/* Cards */
+.card {
+  background-color: #3d3d3d;
+  border-radius: 12px;
+  padding: 20px 25px;
+  color: #fff;
+  line-height: 1.6em;
+}
+
+.card h3 {
+  font-size: 1.1em;
+  margin-bottom: 10px;
+}
+
+.card ul {
+  list-style: none;
+}
+
+.card ul li {
+  font-size: 0.9em;
+  color: #e5e5e5;
+  margin-bottom: 6px;
+}
+
+.card.large {
+  grid-column: span 2;
+}
+
+.card.small {
+  grid-column: span 1;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.edit {
+  font-size: 0.9em;
+  color: #ffb400;
+  text-decoration: none;
+}
+
+.edit:hover {
+  text-decoration: underline;
+}
+
+/* Scrollbar */
+.main::-webkit-scrollbar {
+  width: 8px;
+}
+.main::-webkit-scrollbar-thumb {
+  background-color: #444;
+  border-radius: 5px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .sidebar {
+    width: 80px;
+  }
+
+  .nav li {
+    font-size: 14px;
+    padding: 14px;
+    text-align: center;
+  }
+
+  .main {
+    padding: 40px 25px;
+  }
+
+  .card.large {
+    grid-column: span 1;
+  }
+}

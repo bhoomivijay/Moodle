@@ -1,0 +1,162 @@
+/* Reset and base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1f1f1f;
+  color: #fff;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Main layout */
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #000;
+  width: 88%;
+  max-width: 1200px;
+  height: 650px;
+  position: relative;
+  padding: 0 40px;
+}
+
+/* Back arrow */
+.back-arrow {
+  position: absolute;
+  top: 30px;
+  left: 40px;
+  color: #fff;
+  font-size: 26px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.back-arrow:hover {
+  color: #f5aa28;
+}
+
+/* Left section */
+.left {
+  flex: 0.9;  /* slightly reduced to center the layout */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo {
+  font-size: 220px;
+  font-weight: 700;
+  color: #f5aa28;
+  font-family: sans-serif;
+  line-height: 0.9;
+  margin-left: -20px; /* slight shift left */
+}
+
+/* Divider line */
+.divider {
+  width: 1px;
+  height: 75%;
+  background-color: #444;
+}
+
+/* Right section */
+.right {
+  flex: 1.1;  /* slightly reduced */
+  padding-left: 60px; /* reduced from 80px */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+h1 {
+  font-size: 50px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.description {
+  color: #ccc;
+  font-size: 15px;
+  line-height: 1.6;
+  max-width: 500px;
+  margin-bottom: 40px;
+}
+
+/* Form layout */
+.form-section {
+  margin-bottom: 35px;
+}
+
+label {
+  display: block;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.input-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+input {
+  flex: 1;
+  background-color: transparent;
+  border: 1px solid #555;
+  border-radius: 3px;
+  padding: 10px 12px;
+  color: #fff;
+  font-size: 15px;
+}
+
+input::placeholder {
+  color: #aaa;
+}
+
+/* Submit button */
+button {
+  background-color: #f5aa28;
+  color: #000;
+  font-weight: 700;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+button:hover {
+  background-color: #ffc24b;
+}
+
+/* Responsive */
+@media (max-width: 950px) {
+  .container {
+    flex-direction: column;
+    height: auto;
+    padding: 50px 0;
+  }
+
+  .divider {
+    display: none;
+  }
+
+  .right {
+    padding-left: 0;
+    width: 85%;
+  }
+
+  .logo {
+    font-size: 150px;
+    margin-bottom: 30px;
+    margin-left: 0;
+  }
+}

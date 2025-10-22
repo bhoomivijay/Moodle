@@ -1,0 +1,140 @@
+/* Reset and base setup */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1f1f1f;
+  color: #fff;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Main container */
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #000;
+  width: 90%;
+  max-width: 1100px;
+  height: 600px;
+  border: 2px solid #1f1f1f;
+}
+
+/* Left Section */
+.left {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo {
+  font-size: 250px;
+  font-weight: 700;
+  color: #f5aa28;
+  font-family: sans-serif;
+  line-height: 0.9;
+}
+
+/* Divider line */
+.divider {
+  width: 1px;
+  height: 70%;
+  background-color: #444;
+}
+
+/* Right Section */
+.right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+h1 {
+  font-size: 50px;
+  font-weight: 400;
+  margin-bottom: 40px;
+}
+
+/* Input fields */
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 320px;
+}
+
+input {
+  width: 100%;
+  background-color: transparent;
+  border: 1px solid #555;
+  border-radius: 3px;
+  padding: 10px 12px;
+  margin-bottom: 20px;
+  color: #fff;
+  font-size: 15px;
+}
+
+input::placeholder {
+  color: #aaa;
+}
+
+/* Login button */
+button {
+  width: 100%;
+  background-color: #f5aa28;
+  color: #000;
+  border: none;
+  padding: 12px 0;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 5px;
+  transition: background-color 0.2s ease-in-out;
+}
+
+button:hover {
+  background-color: #ffc24b;
+}
+
+/* Forgot password */
+.forgot {
+  color: #ccc;
+  font-size: 14px;
+  margin-top: 10px;
+  align-self: flex-end;
+  text-decoration: none;
+}
+
+.forgot:hover {
+  color: #f5aa28;
+}
+
+/* Responsiveness */
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+    height: auto;
+    padding: 50px 0;
+  }
+  .divider {
+    display: none;
+  }
+  .logo {
+    font-size: 150px;
+    margin-bottom: 40px;
+  }
+  form {
+    width: 80%;
+  }
+}
